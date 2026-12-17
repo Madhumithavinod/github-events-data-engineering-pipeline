@@ -1,0 +1,21 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+
+# Logs
+logs/*.log
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+data/raw/*
+data/processed/*
